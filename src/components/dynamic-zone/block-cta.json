@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_dynamic_zone_block_ctas",
+  "info": {
+    "displayName": "BlockCta"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

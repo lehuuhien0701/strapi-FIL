@@ -1,0 +1,107 @@
+{
+  "collectionName": "components_dynamic_zone_our_services_boxes",
+  "info": {
+    "displayName": "OurServicesBox"
+  },
+  "options": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "box_left_icon": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box_left_title": {
+      "type": "string"
+    },
+    "box_left_description": {
+      "type": "text"
+    },
+    "box_left_list_details": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "box_left_thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box_center_1_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box_center_1_title": {
+      "type": "string"
+    },
+    "box_center_1_description": {
+      "type": "text"
+    },
+    "box_center_2_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box_center_2_title": {
+      "type": "string"
+    },
+    "box_center_2_description": {
+      "type": "text"
+    },
+    "box_right_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box_right_title": {
+      "type": "string"
+    },
+    "box_right_description": {
+      "type": "text"
+    },
+    "box_right_list_details": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "box_right_thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

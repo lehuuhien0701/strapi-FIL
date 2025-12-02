@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Pages",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "slug": {
+      "type": "uid",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true,
+      "default": "slug"
+    },
+    "dynamic_zone": {
+      "type": "dynamiczone",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "components": [
+        "dynamic-zone.hero",
+        "dynamic-zone.features",
+        "dynamic-zone.testimonials",
+        "dynamic-zone.how-it-works",
+        "dynamic-zone.brands",
+        "dynamic-zone.pricing",
+        "dynamic-zone.launches",
+        "dynamic-zone.cta",
+        "dynamic-zone.form-next-to-section",
+        "dynamic-zone.faq",
+        "dynamic-zone.banner-page",
+        "dynamic-zone.bannerhome",
+        "dynamic-zone.section-block",
+        "dynamic-zone.block-cta",
+        "dynamic-zone.our-role",
+        "dynamic-zone.section-block-commitment-card",
+        "dynamic-zone.background-full",
+        "dynamic-zone.real-estate-barometer",
+        "dynamic-zone.news-innovation",
+        "dynamic-zone.why-join",
+        "dynamic-zone.three-pillars-section",
+        "dynamic-zone.our-founding-values",
+        "dynamic-zone.governance-structure",
+        "dynamic-zone.member-directory-block",
+        "dynamic-zone.member-profile",
+        "dynamic-zone.our-services-box",
+        "dynamic-zone.blog",
+        "dynamic-zone.image-address-social",
+        "dynamic-zone.form-contact"
+      ]
+    }
+  }
+}

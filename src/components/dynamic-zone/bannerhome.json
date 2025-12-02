@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_dynamic_zone_bannerhomes",
+  "info": {
+    "displayName": "BannerHome"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "primary_button": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "second_button": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "icon_label": {
+      "type": "string"
+    },
+    "background": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

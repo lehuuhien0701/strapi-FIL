@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_dynamic_zone_governance_structures",
+  "info": {
+    "displayName": "governance_structure"
+  },
+  "options": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "governance_structure": {
+      "type": "component",
+      "component": "dynamic-zone.governance-structure-content",
+      "repeatable": true,
+      "max": 4
+    },
+    "title_box_white": {
+      "type": "string"
+    },
+    "description_box_white": {
+      "type": "text"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "GovernanceStructure",
+        "AvailableContent",
+        "ObjectivesofthePartnerships",
+        "ASinglePointOfContact"
+      ]
+    }
+  },
+  "config": {}
+}

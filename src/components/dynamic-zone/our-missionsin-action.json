@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_dynamic_zone_our_missionsin_actions",
+  "info": {
+    "displayName": "OurMissionsinAction"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "sub_description": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_dynamic_zone_section_block_commitment_cards",
+  "info": {
+    "displayName": "SectionBlockCommitmentCard"
+  },
+  "options": {},
+  "attributes": {
+    "SectionBlockCommitmentCard": {
+      "type": "component",
+      "component": "dynamic-zone.block-commitment-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

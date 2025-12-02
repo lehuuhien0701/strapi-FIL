@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_dynamic_zone_our_roles",
+  "info": {
+    "displayName": "OurRole"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "title_blockcta": {
+      "type": "string"
+    },
+    "blockcta": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "title_blockcta2": {
+      "type": "string"
+    },
+    "blockcta2": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "our_missions_in_action": {
+      "type": "component",
+      "component": "dynamic-zone.our-missionsin-action",
+      "repeatable": true
+    },
+    "note": {
+      "type": "text"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "OurRoleSection",
+        "ProgressJourneySection",
+        "MissionGrid",
+        "MissionGridFourColumns"
+      ]
+    }
+  },
+  "config": {}
+}

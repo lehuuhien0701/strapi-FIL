@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_dynamic_zone_our_founding_values",
+  "info": {
+    "displayName": "OurFoundingValues"
+  },
+  "options": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "sub_title_section": {
+      "type": "text"
+    },
+    "our_founding_values": {
+      "type": "component",
+      "component": "dynamic-zone.our-missionsin-action",
+      "repeatable": true
+    },
+    "note": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

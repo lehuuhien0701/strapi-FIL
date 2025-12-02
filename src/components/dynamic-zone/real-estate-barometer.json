@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_dynamic_zone_real_estate_barometers",
+  "info": {
+    "displayName": "RealEstateBarometer"
+  },
+  "options": {},
+  "attributes": {
+    "background": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "primary_button": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "details": {
+      "type": "component",
+      "component": "dynamic-zone.details-real-estate-barometer",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,74 @@
+{
+  "collectionName": "components_dynamic_zone_why_joins",
+  "info": {
+    "displayName": "WhyJoin"
+  },
+  "options": {},
+  "attributes": {
+    "title_top_section": {
+      "type": "string"
+    },
+    "description_top_section": {
+      "type": "text"
+    },
+    "list_details_top_section": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "background": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon_comment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "icon_text": {
+      "type": "string"
+    },
+    "blockcta": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "text_search_members_directory": {
+      "type": "string"
+    },
+    "link_members_directory": {
+      "type": "string"
+    },
+    "pmembers_directory_search": {
+      "type": "enumeration",
+      "enum": [
+        "show",
+        "hide"
+      ]
+    }
+  },
+  "config": {}
+}

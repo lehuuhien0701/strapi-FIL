@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_dynamic_zone_details_real_estate_barometers",
+  "info": {
+    "displayName": "DetailsRealEstateBarometer"
+  },
+  "options": {},
+  "attributes": {
+    "percen": {
+      "type": "string"
+    },
+    "sub_percen": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

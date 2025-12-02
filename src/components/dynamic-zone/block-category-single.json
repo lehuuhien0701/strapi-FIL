@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_dynamic_zone_block_category_singles",
+  "info": {
+    "displayName": "BlockCategorySingle"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "list_details": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

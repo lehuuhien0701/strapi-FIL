@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_dynamic_zone_member_directory_blocks",
+  "info": {
+    "displayName": "MemberDirectoryBlock"
+  },
+  "options": {},
+  "attributes": {
+    "text_search": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

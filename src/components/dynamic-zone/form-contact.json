@@ -1,0 +1,56 @@
+{
+  "collectionName": "components_dynamic_zone_form_contacts",
+  "info": {
+    "displayName": "FormContact"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "box_right_title": {
+      "type": "string"
+    },
+    "box_right_description": {
+      "type": "text"
+    },
+    "box_right_location": {
+      "type": "string"
+    },
+    "list_details": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "full_name_label": {
+      "type": "string"
+    },
+    "email_label": {
+      "type": "string"
+    },
+    "phone_label": {
+      "type": "string"
+    },
+    "purpose_label": {
+      "type": "string"
+    },
+    "additional_information_label": {
+      "type": "string"
+    },
+    "agreement_label": {
+      "type": "text"
+    },
+    "submit_label": {
+      "type": "string"
+    },
+    "member": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "select_purpose": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

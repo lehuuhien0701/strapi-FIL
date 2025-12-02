@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_dynamic_zone_image_address_socials",
+  "info": {
+    "displayName": "ImageAddressSocial"
+  },
+  "options": {},
+  "attributes": {
+    "background": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "phone_text": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "social_x": {
+      "type": "string"
+    },
+    "social_facebook": {
+      "type": "string"
+    },
+    "social_youtube": {
+      "type": "string"
+    },
+    "social_instagram": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

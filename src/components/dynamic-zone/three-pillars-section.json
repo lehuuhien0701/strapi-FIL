@@ -1,0 +1,64 @@
+{
+  "collectionName": "components_dynamic_zone_three_pillars_sections",
+  "info": {
+    "displayName": "ThreePillarsSection"
+  },
+  "options": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "description_section": {
+      "type": "text"
+    },
+    "box1_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box1_title": {
+      "type": "string"
+    },
+    "box1_description": {
+      "type": "text"
+    },
+    "box2_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box2_title": {
+      "type": "string"
+    },
+    "box2_description": {
+      "type": "text"
+    },
+    "box3_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "box3_title": {
+      "type": "string"
+    },
+    "box3_description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

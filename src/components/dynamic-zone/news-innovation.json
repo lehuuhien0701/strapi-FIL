@@ -1,0 +1,122 @@
+{
+  "collectionName": "components_dynamic_zone_news_innovations",
+  "info": {
+    "displayName": "NewsInnovation"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon1": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "detail_icon1": {
+      "type": "text"
+    },
+    "icon2": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "detail_icon2": {
+      "type": "text"
+    },
+    "icon3": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "detail_icon3": {
+      "type": "text"
+    },
+    "icon_box1_small": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title_box1_small": {
+      "type": "string"
+    },
+    "button_text_box1_small": {
+      "type": "string"
+    },
+    "button_link_box1_small": {
+      "type": "string"
+    },
+    "icon_box2_small": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title_box2_small": {
+      "type": "string"
+    },
+    "button_text_box2_small": {
+      "type": "string"
+    },
+    "button_link_box2_small": {
+      "type": "string"
+    },
+    "icon_box_big": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title_box_big": {
+      "type": "string"
+    },
+    "button_text_box_big": {
+      "type": "string"
+    },
+    "button_link_box_big": {
+      "type": "string"
+    },
+    "background_image_box_big": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

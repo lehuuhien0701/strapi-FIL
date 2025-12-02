@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_dynamic_zone_section_blocks",
+  "info": {
+    "displayName": "ImageContent"
+  },
+  "options": {},
+  "attributes": {
+    "background": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "note": {
+      "type": "string"
+    },
+    "blockcta": {
+      "type": "component",
+      "component": "dynamic-zone.block-cta",
+      "repeatable": true
+    },
+    "content_bottom": {
+      "type": "text"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "ImageLeft",
+        "ImageRight"
+      ]
+    }
+  },
+  "config": {}
+}

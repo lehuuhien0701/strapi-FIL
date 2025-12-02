@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "Footer",
+    "icon": "apps",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "copyright": {
+      "type": "text"
+    },
+    "designed_developed_by": {
+      "type": "text"
+    },
+    "menu_footer": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "social": {
+      "type": "component",
+      "component": "global.social",
+      "repeatable": true
+    }
+  }
+}
